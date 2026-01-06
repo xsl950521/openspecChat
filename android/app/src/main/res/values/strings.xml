@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">蓝色交友</string>
+    <string name="title_activity_main">蓝色交友</string>
+    <string name="package_name">com.openspecchat.datingapp</string>
+    <string name="custom_url_scheme">com.openspecchat.datingapp</string>
+</resources>
